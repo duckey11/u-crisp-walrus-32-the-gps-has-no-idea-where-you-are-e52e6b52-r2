@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "My map shows a roundabout ahead, but it's a field full of cows "
-    "staring at your headlights. In 50 metres, take the second exit "
+    "judging your headlights. In 50 metres, take the second exit "
     "past the sheep."
 )
 
